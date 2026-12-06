@@ -5,6 +5,7 @@ require("dotenv").config()
 app.use(express.json())
 
 const userRoutes = require("./server/routes/user")
+const postRoutes = require("./server/routes/post")
 
 //CORS middleware
 app.use(function(req, res, next) {
@@ -15,6 +16,7 @@ app.use(function(req, res, next) {
 });
 
 app.use('/user', userRoutes)
+app.use('/post', postRoutes)
 
 const PORT = process.env.PORT || 3001
 app.listen(PORT, () => console.log(`Server listening on port ${PORT}!`))
