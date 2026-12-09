@@ -1,4 +1,6 @@
 //Registration Form
+
+
 let registerForm = document.getElementById('registerForm');
 registerForm.addEventListener('submit', register)
 

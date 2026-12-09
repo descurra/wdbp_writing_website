@@ -18,5 +18,9 @@ app.use(function(req, res, next) {
 app.use('/user', userRoutes)
 app.use('/post', postRoutes)
 
-const PORT = process.env.PORT || 3001
+app.get('*', function (req, res) {
+  res.sendFile(path.resolve(__dirname, 'public', 'bmi.html'));
+});
+
+const PORT = process.env.PORT || 5500
 app.listen(PORT, () => console.log(`Server listening on port ${PORT}!`))
