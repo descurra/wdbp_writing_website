@@ -50,5 +50,11 @@ async function readPost(post) {
     return cuser    
 }
 
+async function getPosts() {
+    let sql = "SELECT * FROM Post;"
 
-module.exports = {createPost, readPost }
+    return await con.query(sql)
+}
+
+
+module.exports = {getPosts, createPost, readPost }
