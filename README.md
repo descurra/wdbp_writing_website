@@ -39,14 +39,14 @@ Resulting Tables:
 
 
 Setup and Execution Intructions:
-On your IDE, clone the project using the following link: https://github.com/descurra/wdbp_writing_website.git
+    On your IDE, clone the project using the following link: https://github.com/descurra/wdbp_writing_website.git
 
-Once you have done that, run the project on your server and go to the rgister page. 
+    Once you have done that, run the project on your server and go to the rgister page. 
 
-Enter your registration details. Once you have done that, go to the post page. 
+    Enter your registration details. Once you have done that, go to the post page. 
 
-You should be able to make add your content and what type of writing you are doing. 
+    You should be able to make add your content and what type of writing you are doing. 
 
 
 Further Work and Enhancements:
-My app could be improved by adding the ability to comment on posts and add edits to them. Users should be able to friend each other and directly chat with each other without the conversation becoming public. I would also want to add a opage where users can write and save drafts of their writing wihtout having to post about it. 
+    My app could be improved by adding the ability to comment on posts and add edits to them. Users should be able to friend each other and directly chat with each other without the conversation becoming public. I would also want to add a opage where users can write and save drafts of their writing wihtout having to post about it. 
