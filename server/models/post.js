@@ -4,13 +4,13 @@ const bcrypt = require("bcrypt")
 async function createTable() {
     let sql = `
       CREATE TABLE IF NOT EXISTS Post(
-       postID INT NOT NULL, 
-       post_content VARCHAR(255) NOT NULL,
-       type_of_writing VARCHAR(255) NOT NULL,
-       post_date VARCHAR(255) NOT NULL,
-       post_likes INT,
+       postID INT NOT NULL AUTO_INCREMENT, 
+       postContent VARCHAR(255) NOT NULL,
+       typeOfWriting VARCHAR(255) NOT NULL,
+       postDate VARCHAR(255) ,
+       postLikes INT DEFAULT 0,
        CONSTRAINT post_pk PRIMARY KEY(post_id),
-       user_id INT,
+       userID INT,
        CONSTRAINT user_fk FOREIGN KEY(user_id) REFERENCES User(user_id)
     );`
 
@@ -20,8 +20,8 @@ createTable()
 
 async function postExists(post) {
     let sql = `
-      SELECT * FROM Pser 
-      WHERE post_content=>?
+      SELECT * FROM Post 
+      WHERE post_content=?
     `
     let cuser = await con.query(sql, [post.post_content])
     return cuser[0]
@@ -31,8 +31,8 @@ async function postExists(post) {
 async function createPost(post) {
     
     let sql = `
-      INSERT INTO Post(post_content, type_of_writing)
-      VALUES(?, ?)
+      INSERT INTO Post(postContent, typeOfWwriting, postDate, userID)
+      VALUES(?, ?, ?, ?)
     `
 
     await con.query(sql, [post.post_content, post.type_of_writing])

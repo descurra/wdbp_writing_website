@@ -31,8 +31,8 @@ loginForm.addEventListener('submit', login)
 
 function login(e){
     e.preventDefault()
-    let username = document.getElementById('loginUsername').value;
-    let password = document.getElementById('loginPassword').value;
+    let username = document.getElementById('username').value;
+    let password = document.getElementById('password').value;
 
     //User Object
     const loginUser = {
